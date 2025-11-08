@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js"></script>
+        <title>main page</title>
+        <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 20px;
+      background: #f5f5f5;
+    }
+
+    #map {
+      width: 100%;
+      height: 400px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+      margin-top: 20px;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      background-color: #4285f4;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #3367d6;
+    }
+
+    p {
+      font-size: 18px;
+    }
+  </style>
+    </head>
+    <body>
+        <h1>🌎 Find My Location</h1>
+  <p>Click the button to see your location on Google Map:</p>
+  <button onclick="getLocation()">Show My Location</button>
+
+  <div id="output"></div>
+  <div id="map"></div>
+
+  <script>
+    function getLocation() {
+      const output = document.getElementById("output");
+      if (navigator.geolocation) {
+        output.innerHTML = "📍 Getting your location...";
+        navigator.geolocation.getCurrentPosition(showPosition, showError);
+      } else {
+        output.innerHTML = "❌ Geolocation is not supported by your browser.";
+      }
+    }
+
+    function showPosition(position) {
+      const lat = position.coords.latitude;
+      const lon = position.coords.longitude;
+      const mapFrame = `<iframe
+          width="100%"
+          height="400"
+          style="border:0;"
+          loading="lazy"
+          allowfullscreen
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=${lat},${lon}&hl=en&z=14&output=embed">
+        </iframe>`;
+
+      document.getElementById("output").innerHTML = `
+        ✅ Your location detected!<br>
+        Latitude: ${lat.toFixed(5)}<br>
+        Longitude: ${lon.toFixed(5)}
+      `;
+      document.getElementById("map").innerHTML = mapFrame;
+    }
+
+    function showError(error) {
+      const output = document.getElementById("output");
+      switch (error.code) {
+        case error.PERMISSION_DENIED:
+          output.innerHTML = "❌ User denied the request for Geolocation.";
+          break;
+        case error.POSITION_UNAVAILABLE:
+          output.innerHTML = "⚠️ Location information is unavailable.";
+          break;
+        case error.TIMEOUT:
+          output.innerHTML = "⌛ The request to get user location timed out.";
+          break;
+        default:
+          output.innerHTML = "❗ An unknown error occurred.";
+          break;
+      }
+    }
+  </script>
+<!--
+HTML APIs
+All browsers have a set of built-in Web APIs to support complex operations, and to help accessing data.
+
+Here are some of the main HTML5 APIs:
+
+1. Geolocation API - This API is used to access the current location of a user (with latitude and longitude).
+
+2. Drag and Drop API - This API enables you to use drag-and-drop features in browsers.
+
+3. Web Storage API - This API has mechanisms to let browsers store key/value pairs (in a more intuitive way than cookies).
+
+4. Web Workers API - This API allows a JavaScript to run in the background, without affecting the performance of the page. Users can continue to do whatever they want: clicking, selecting things, etc., while the web worker runs in the background.
+
+5. Server-Sent Events API - This API allows a web page to automatically get updates from a server.
+
+6. Canvas API - This API lets you draw graphics, on the fly, via JavaScript.
+-->
+    </body>
+</html>
+

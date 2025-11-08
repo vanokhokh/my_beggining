@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!--ყველა რესპონსიული გვერდი იწყება ამით რომ პატარა ეკრანზე ქონდეს რესპონსიულობა-->
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js"></script>
+        <title>main page</title>
+        <style>
+            /*მედია გამოიყენება კონკრეტულ ეკრანზე როგორ მოერგოს*/
+            @media (max-width:480px) {
+               body {
+                background: lightblue;
+                } /*ტელეფონებზე*/
+            }
+            @media ((min-width:481px) and (max-width:768px)) {
+               body {
+                background: black;
+                } /*ტაბლეტებისთვის*/
+            }
+            @media ((min-width:769px) and (max-width:1024px)) {
+               body {
+                background: blue;
+                } 
+            }
+
+            @media (min-width: 1025px) {
+                body {
+                    background: red;
+                }
+            }
+            /*ასევე ინდა გამოვიყენოთ ბუტსტრაფი ფლექსი და გრიდი*/
+        </style>
+    </head>
+    <body>
+        <img src="img_girl.jpg" style="max-width:100%;height:auto;">
+        <!--max-width_ით ვუთითებთ რომ იყოს ამ ფოტოს მაქსიმალური ზომა და არა რაიმე კონკრეტული დივის და აღარ გაიწელება-->
+<!------------------------------------------------------------------------------------------------------------------------------------------->
+        <picture>
+            <source srcset="img_smallflower.jpg" media="(max-width: 600px)">
+            <source srcset="img_flowers.jpg" media="(max-width: 1500px)">
+            <source srcset="flowers.jpg">
+            <img src="img_smallflower.jpg" alt="Flowers">
+        </picture>
+        <!--კონკრეტულ ეკრანზე კონკრეტული სურათი იქნება-->
+<!------------------------------------------------------------------------------------------------------------------------------------------->
+        <h1 style="font-size:10vw;  height: 50vh;">Hello World</h1>
+        <!--
+            vw ნიშნავს viewport width ეკრანის სიგანის პროცენტს 1 vw ნიშნავს ეკრანის სიგანის 1%_ს, vh არის ეკრანის სიმაღლე იგივე პრინციპით
+        -->
+<!------------------------------------------------------------------------------------------------------------------------------------------->
+        <!-- 
+            როცა %_ს ვიყენებთ მშობლის ზომაზეა დამოკიდებული ელემენტი
+            vw ეკრანის სიგანის პროცენტი
+            vh ეკრანის სიმაღლის პროცენტი
+            em / rem ფონტის ზომაზე დამოკიდებული ელემენტები
+        -->
+    </body>
+</html>

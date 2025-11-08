@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js"></script>
+        <title>main page</title>
+    </head>
+    <body>
+        <iframe src="https://www.wikipedia.org"
+                width="600"
+                height="400"
+                title="Wikipedia"
+                sandbox
+                
+                >
+        </iframe> <br>        
+        <!--
+        sandbox - უსაფრთხოებისთვისაა და ზღუდავ რაიმე ქმედებებს
+        title - აღწერილობა ლინკის (აუცილებელია)
+        name - სახელს არქმევს აიფრეიმს რომ ლინკში გამოვიყენოთ ან სხვაგან
+        allowfullscreen - ნებას აძლევს საიტზე მთლიანად გაიშალოს
+        -->
+<!--------------------------------------------------------------------------------------->
+        <iframe name="first" width="400" height="300" title="info"></iframe>
+        <a href="forms.html" target="first">ფორმების გვერდი</a> <br>
+        <!--ჩაიტვირთება ამ აიფრეიმში ის გვერდი რომელსაც მივუთითებთ-->
+<!---------------------------------------------------------------------------------------->
+        <iframe width="560" height="315" 
+            src="https://www.youtube.com/embed/vL7BvJ3Qd_0?si=VMghPQzitqB4GTo_" 
+            title="YouTube video player" 
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+            referrerpolicy="strict-origin-when-cross-origin" 
+            allowfullscreen>
+        </iframe>
+        <!--კონკრეტული ვიდეოს წამოღება-->
+    </body>
+</html>

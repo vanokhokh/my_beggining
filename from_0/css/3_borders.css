@@ -1,0 +1,55 @@
+p.dotted {border-style: dotted;}
+p.dashed {border-style: dashed;}
+p.solid {border-style: solid;}
+p.double {border-style: double;}
+p.groove {border-style: groove;}
+p.ridge {border-style: ridge;}
+p.inset {border-style: inset;}
+p.outset {border-style: outset;}
+p.none {border-style: none;}
+p.hidden {border-style: hidden;}
+p.mix {
+    border-style: dotted dashed solid double;
+    border-width: 5px;
+    border-width: 20px 5px; /* 20px top and bottom, 5px on the sides */
+    border-width: 25px 10px 4px 35px; /* 25px top, 10px right, 4px bottom and 35px left */
+
+    border-color: blue;
+    border-color: red green blue yellow; /* red top, green right, blue bottom and yellow left */
+
+    border-top-style: dotted;
+    border-right-style: solid;
+    border-bottom-style: dotted;
+    border-left-style: solid;
+    border-style: dotted solid double dashed;
+    border-style: dotted solid double;
+    border-style: dotted solid;
+
+    border-radius: 5px;
+    border-top-right-radius: 10px;
+    border-radius: 0 50px 0 50px; /* სხვადასხვა კუთხე */
+}
+
+div {
+  border: 10px solid transparent;
+  border-image: url("border.png") 30 round;
+}
+
+table {
+  border-collapse: collapse;
+  /* border-collapse: separate; */
+  border-spacing: 10px 5px;
+}
+
+h1 {
+  border: 2px solid black;
+}
+
+input:focus {
+  outline: 2px solid blue;
+  outline-offset: 5px;
+}
+/*განსხვავება ოუთლაინს და ბორდერს შორის არის ის რომ ოუთლაინი გამოიყენება რაიმეზე დაჭერისას
+  მდებარეობა ოუთლაინი არის ბორდერის გარეთ და არ ზრდის ელემენტის ზომას
+  შესაძლებელია ელემენტის ფორმა არ გაითვალისწინოს
+*/

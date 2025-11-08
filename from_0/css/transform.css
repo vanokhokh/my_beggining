@@ -1,0 +1,70 @@
+div{
+    width: 10vw;
+    height: 10vh;
+    background-color: brown;
+      transition: transform 0.5s;
+  transition-delay: 1s;
+
+}
+#div1 {transition-timing-function: linear;}
+#div2 {transition-timing-function: ease;}
+#div3 {transition-timing-function: ease-in;}
+#div4 {transition-timing-function: ease-out;}
+#div5 {transition-timing-function: ease-in-out;}
+div:hover{
+    /*  transform: translateX(100px);
+        transform: translateY(100px); */
+    /*  transform: rotate(-45deg); 
+        transform: rotate(45deg);
+
+    */
+/* 
+    transform: translate(20vw, 20vh);
+    transform: scale(1.5);
+    transform: scaleX(0.5);
+    transform: scaleY(0.5);
+    transform: skew(20deg, 10deg);
+/* transform: matrix(scaleX, skewY, skewX, scaleY, translateX, translateY); */
+    /* transform: matrix(1, 0.3, 0.2, 1, 50, 20);
+transform: translateX(50px) rotate(15deg) scale(1.2); */ 
+
+  transform: rotateX(45deg);
+    transform: rotateY(45deg);
+  transform: rotateZ(45deg);
+
+  transform-style: preserve-3d;
+transform-origin: top left;
+
+}
+
+
+/*animation*/
+@keyframes move {
+  from { left: 0; }
+  to { left: 200px; }
+}
+@keyframes colorChange {
+  0%   { background: red; }
+  50%  { background: yellow; }
+  100% { background: green; }
+}
+.box {
+  position: relative;
+  width: 100px;
+  height: 100px;
+  background: red;
+  animation-name: move;
+  animation-duration: 2s;
+    animation-delay: 2s;
+  animation-iteration-count: 3;
+  animation-direction: reverse;
+  animation-fill-mode: forwards;
+
+
+
+}
+#div1 {animation-timing-function: linear;}
+#div2 {animation-timing-function: ease;}
+#div3 {animation-timing-function: ease-in;}
+#div4 {animation-timing-function: ease-out;}
+#div5 {animation-timing-function: ease-in-out;}

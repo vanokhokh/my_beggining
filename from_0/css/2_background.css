@@ -1,0 +1,55 @@
+body {
+  background-image: url(images/thumb-1920-1330526.png);
+  background-repeat: no-repeat;
+  background-size: cover; 
+  background-attachment: fixed;     
+
+            /* ბექგრაუნდის გამეორება */
+  /* background-repeat: repeat; */
+  /* background-repeat: repeat-x;       იმეორებს ჰორიზონტალურად */
+  /* background-repeat: repeat-y;      იმეორებს ვერტიკალურად */
+  /* background-repeat: space;          ანაწილებს სივრცეებით */
+  /* background-repeat: round;         ზომავს ისე, რომ ზუსტად დაეტიოს */
+/*===========================================================================================*/
+
+              /* ბექგრაუნდის პოზიცია */
+  /* background-position: center;  */
+  /* background-position: top right;       ზემოთ მარჯვნივ */
+  /* background-position: 20px 50px;       ზუსტად მითითებული კოორდინატებით */
+/*===========================================================================================*/
+
+              /* ბექგრაუნდის ზომები */
+  /* background-size: auto;       ნაგულისხმევი ზომა */
+  /* background-size: contain;    ჩაეტევა მთლიანად, პროპორციების შენარჩუნებით */
+  /* background-size: 100% 100%;  ავსებს ელემენტს კონკრეტული ზომით */
+/*===========================================================================================*/
+
+                  /* ბექგრაუნდის მოძრაობა სქროლისას */
+  /* background-attachment: scroll;   ფონი მოძრაობს ტექსტთან ერთად */
+  /* background-attachment: fixed;    ფონი რჩება სტატიკურად */
+  /* background-attachment: local;    მოძრაობს ელემენტის შიგთავსთან ერთად */
+/*===========================================================================================*/
+
+                  /* ბექგრაუნდის მოცულობა მშბელში */
+  /* background-clip: border-box;   დეფოლტი - ავსებს მთელ ელემენტს */
+  /* background-clip: padding-box;  /* არ გადადის border-ზე */
+  /* background-clip: content-box;  მხოლოდ ტექსტის არე */ 
+
+/*===========================================================================================*/
+                  /* ბექგრაუნდის დასაწყისი */
+  /* background-origin: border-box;   ფონი იწყება border-იდან */
+  /* background-origin: padding-box;  /* ფონი იწყება padding-იდან (დეფოლტი) */
+  /* background-origin: content-box;  ფონი იწყება ტექსტის არედან */ 
+/*===========================================================================================*/
+/* ორი სურათის ერთად გამოყენება ბექგრაუნდად*/
+/* body {
+  background-image: url("stars.png"), url("sky.jpg");
+  background-position: center, top;
+  background-repeat: no-repeat, repeat;
+  background-size: contain, cover;
+} */
+ /* შორტჰენდი 
+ background: url("bg.jpg") no-repeat center/cover fixed #222;
+background: [color] [image] [position]/[size] [repeat] [attachment];
+*/
+}

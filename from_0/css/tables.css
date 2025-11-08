@@ -1,0 +1,64 @@
+table, th, td {
+    border-collapse: collapse; /* ორმაგი ხაზების მაგივრად ერთ ხაზიან ბორდერს შეუქმნის */
+    border: 1px solid;
+}
+
+table { 
+  width: 60%;
+  margin: auto; /* თეიბლს გაცენტრავს */
+  border-collapse: separate;
+  border-spacing: 15px; /*სვეტებს და სტრიქონებს შორის გააჩენს ადგილს ოღონდ კოლაფსის სეპარეიტთან ერთად მოქმედებს მხოლოდ*/
+  text-align: left;
+  font-family: Arial, sans-serif;
+}
+
+th, td {
+  border: 1px solid #888;
+  padding: 8px 12px;
+}
+
+th {
+    background-color: #333;
+    text-align: center;      /* მონაცემები მარჯვნივ */
+    padding: 8px 12px; /* ზედა/ქვედა, მარცხენა/მარჯვნივ */
+    color: white;
+}
+
+td {
+    text-align: right;      /* მონაცემები მარჯვნივ */
+    padding: 8px 12px; /* ზედა/ქვედა, მარცხენა/მარჯვნივ */
+}
+/*--------------------------------------------------------------------------------------------------*/
+/*nth-child მშობელს კლასში განლაგების მიხედვით გვაძლევს წვდომას შვილ ელემენტებზე */
+tr:nth-child(even) {
+    background-color: #f2f2f2; 
+    /* 
+    even არის ლუწი ელემენტები ანუ მეორე მეოთხე ...  
+    odd არის კენტი ელემენტები ანუ პირველი მესამე მეხუთე
+    tr:nth-child(2) ეს პირდაპირ მეორე ელემენტია
+    */ 
+}
+
+tr:hover {
+    background-color: #ddd;
+}
+
+caption {
+  caption-side: top;   /* ან bottom */
+  font-weight: bold;
+  font-size: 1.2em;
+  margin-bottom: 10px;
+}
+
+tfoot td {
+  font-weight: bold;
+  background-color: #eee;
+}
+
+/*თუ დივში მექნება თეიბლი და ამ დივ კლასს გავუწერ 
+div.tablecontainer {
+  overflow-x: auto;
+}
+ეკრანის დავიწროებისას გამოუჩნდება თავად ამ დივსს ვერტიკალური სქროლი სქროლი
+  */
+

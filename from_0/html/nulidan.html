@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="style.css"> 
+        <script src="script.js"></script>
+        <title>first page</title>
+    </head>
+    <body>
+<table>
+    <caption>person table</caption>
+    <!--ცხრილის სათაური-->
+    <colgroup>
+        <col span="2" style="background-color: #f2f2f2">
+        <col style="background-color: #ddd">
+        <!--ქოლ არის სვეტი ხოლო სპან არის ეს სვეტი რამდენ სვეტზე გავრცელდეს-->
+    </colgroup>
+        <thead>
+        <!--სათაურებისთვის-->
+            <tr>
+                <th colspan="2">name</th>
+                <!--გააერთიანებს ორ სვეტს-->
+                <th>surname</th>
+                <th>age</th>
+            </tr>  
+        </thead>
+        <tbody>
+        <!--ტანისთვის-->
+        <tr>
+                <td rowspan="2">vano</td>
+                <!--გააერთიანებს ორ სტრიქონს-->
+                <td>khokhobashvili</td>
+                <td>26</td>
+            </tr> 
+        </tbody>
+        <tfoot>
+            <tr>
+                <td>total</td>
+            </tr>
+        </tfoot>
+        <!--ფუტერისთვის-->
+</table>
+
+<table>
+  <tr>
+    <th>Firstname</th>
+    <td>Jill</td>
+    <td>Eve</td>
+  </tr>
+  <tr>
+    <th>Lastname</th>
+    <td>Smith</td>
+    <td>Jackson</td>
+  </tr>
+  <tr>
+    <th>Age</th>
+    <td>94</td>
+    <td>50</td>
+  </tr>
+</table>
+    </body>
+</html>

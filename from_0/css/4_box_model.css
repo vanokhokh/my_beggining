@@ -1,0 +1,73 @@
+/* html ყველა ელემენტი არის ბოქსი რომელიც შედგება 4 ნაწილისგან
+   content - შიგთავსი ანუ ელემენტის რეალური შიგთავსი ფოტო ტექსტი ან სხვა,
+   padding - სივრცე ბორდერს და კონტენტს შორის
+   border - სივრცე ელემენტის გარშემო
+   margin - საზღვარი ბორდერსა და სხვა ელემენტებში
+*/
+div {
+  width: 200px;
+  padding: 10px;
+  border: 5px solid;
+  margin: 20px;
+  /* box-sizing: content-box; დეფაულტად კონტენტ ბოქსია ანუ კონტენტის ზომას ემატება მარჯინის პადინგის და ბორდერის ზომები*/
+  box-sizing: border-box; /*კონტენტის ზომის ცვლილება არ გაზრდის მარჯინ პადინგ ბორდერს და გაიზრდება მხოლოდ კონტენტი */
+} 
+/* ეს ელემენტი დაიკავებდა 270 პიქსელს სიგანეში კონტენტი რომ ყოფილიყო ხოლო ახლა 200 პიქსელს მხოლოდ */
+
+/* ===================== dislplay ===================== */
+/* 
+    display: block; block ელემენტი იკავებს მთლიან სიგანეს მშობლის
+    display: inline; inline ელემენტი იკავებს იმდენს რამდენიც ჭირდება
+    display: inline-block დაიკავებს იმდენს რამდენიც დაჭირდება და ზომების ცვლილებაც შეგვეძლება 
+    display: none მთლიანად ქრება საიტიდან ვითომც არ არსებობს, გამოიყენება ჯავასკრიპტში გამოსაჩენად
+*/
+
+/* ===================== dislplay: flex; ===================== */
+/* ფლექსი გამოიყენება ელემენტების გვერდიგვერდ დასალაგებლად */
+.container {
+  display: flex;
+  justify-content: center; /* ჰორიზონტალური დალაგება ცენტრში */
+  align-items: center;    /* ვერტიკალური დალაგება ცენტრში*/
+  height: 200px;
+  background: lightgray;
+}
+/* ===================== dislplay: grid; ===================== */
+/* გრიდი გამოიყენება სვეტების და სტრიქონების შესაქმნელად */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* 2 სვეტი */
+  gap: 10px;
+}
+
+/* ===================== FLEX BOX ===================== */
+.container {
+  display: flex; /* ან display: inline-flex */
+  flex-direction: column; /* ზემოდან ქვემოთ დაალაგებს */
+  flex-direction: column-reverse; /*ქვემოდან ზემოთ დაალაგებს */
+
+  flex-direction: row; /* მარცხნიდან მარჯვნივ დაალაგებს */
+  flex-direction: row-reverse; /* მარჯვნიდან მარცხნივ დაალაგებს */
+
+  justify-content: baseline; /*x ღერძზე განლაგდება row თუ არის*/
+  justify-content: center;
+  justify-content: end;
+  justify-content: start;
+
+  align-items: baseline; /*y ღერძზე განლაგდება row თუ არის*/
+  align-items: center;
+  align-items: end;
+  align-items: start;
+
+  align-content: baseline;
+
+  flex-wrap: wrap;
+
+  gap: 10px; /*სივრცე ელემენტებს შორის*/
+
+  /* order	შეცვლის ელემენტის თანმიმდევრობას	order: 1;
+    flex-grow	რამდენად გაიზრდება ელემენტი თავისუფალ სივრცეში	flex-grow: 1;
+    flex-shrink	რამდენად შემცირდება ელემენტი მცირე სივრცის შემთხვევაში	flex-shrink: 1;
+    flex-basis	საწყისი ზომა მთავარ ღერძზე	flex-basis: 100px;
+    align-self	განსაზღვრავს კონკრეტული ელემენტის განლაგებას მთავარ ღერძის საწინააღმდეგო ღერძზე	align-self: center; 
+  */
+}

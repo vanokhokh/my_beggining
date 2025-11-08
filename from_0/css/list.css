@@ -1,0 +1,45 @@
+ul.a {
+    list-style-type: circle;   
+    list-style-position: outside;
+}
+ul.b {
+    list-style-type: disc;
+    list-style-position: inside;
+}
+ul.c {
+    list-style-type: square;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+ol{
+  background: salmon;
+  padding: 20px;
+
+}
+ol.d {
+    list-style-type: upper-roman;
+    background: mistyrose;
+    color: darkred;
+    padding: 10px;
+    margin-left: 20px;
+
+}
+ol.e {
+    list-style-type: lower-roman;
+
+}
+ol.f {
+    list-style-type: lower-alpha;
+
+}
+ol.g {
+    list-style-type: decimal;
+
+}
+
+ul {
+  list-style-image: url('sqpurple.gif');
+  list-style-type: square;
+}

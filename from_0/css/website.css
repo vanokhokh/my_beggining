@@ -1,0 +1,11 @@
+
+ul{
+    display: flex;
+}
+ul li{
+    list-style: none;
+    padding-right: 1rem;
+}
+ul li:nth-child(:last-child){
+    padding-right: 0px;
+}

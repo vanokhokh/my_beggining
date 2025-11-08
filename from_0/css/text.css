@@ -1,0 +1,136 @@
+/* text-align არის კონტეინერის შიგნით ჰორიზონტალურად განლაგებისთვის და მოქმედებს ინლაინ ელემენტებზე */
+div {
+  text-align: justify; /* სიტყვებს შორის მანძილს ისე დააშორებს რომ თანაბრად გადანაწილდეს */
+}
+.tooltip {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+}
+
+/* დამალული ტექსტი ნაგულისხმევად */
+.tooltip .tooltiptext {
+  visibility: hidden;
+  width: 140px;
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  border-radius: 6px;
+  padding: 5px 10px;
+  position: absolute;
+  z-index: 1;
+  bottom: 125%; /* ტექსტი ელემენტის ზემოთ */
+  left: 50%;
+  transform: translateX(-50%);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+/* გამოჩენა hover-ზე */
+.tooltip:hover .tooltiptext {
+  visibility: visible;
+  opacity: 1;
+}
+h1 {
+  text-align: center;
+  text-align: justify;
+  text-align-last: justify;
+/*text-align-last ტექსტის ბოლო ხაზს უცვლის განლაგებას*/
+
+}
+/*-----------------------------------------------------------------------------------------------------------------------------------*/
+
+/* vertical-align არის ჰორიზონტალურად განლაგებისთვის */
+p.a {
+  vertical-align: baseline;
+  vertical-align: text-top;
+  vertical-align: sub;
+  vertical-align: super;
+}
+/*-----------------------------------------------------------------------------------------------------------------------------------*/
+
+/*დეკორატორი გამოიყენება ტექსტზე ხაზის მოსაშლელად ან დასამატებლად ან გადასასშლელად*/
+p {
+  text-decoration: underline; /* ქვეშხაზი */
+}
+
+a {
+  text-decoration: none;
+  color: blue;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+p {
+  direction: rtl;
+  unicode-bidi: bidi-override;
+}
+/*-----------------------------------------------------------------------------------------------------------------------------------*/
+
+/* დივის გასაცენტრად გამოიყენება ეს კოდი */
+div {
+  margin: 0 auto;
+  width: 50%;
+}
+/*-----------------------------------------------------------------------------------------------------------------------------------*/
+/*გამოიყენება ტექსტის დიდ პატარა და საწყისი ასოების სიდიდისთვის*/
+p.uppercase {
+  text-transform: uppercase;
+  text-transform: lowercase;
+  text-transform: capitalize;
+
+}
+/*-----------------------------------------------------------------------------------------------------------------------------------*/
+
+/*ინდენტაცია მოქმედებს ტექსტის პირველი ხაზის შესაწევად ან გამოსაწევად*/
+p {
+  text-indent: 50px;
+  text-indent: -50px;
+}
+
+/*ასოებს შორის დაშორებებს აკონტროლებს*/
+.wide {
+  letter-spacing: 4px;   /* ასოებს შორის 4 პიქსელი */
+  letter-spacing: -1px;  /* ასოები უფრო ახლოს არიან ერთმანეთთან */
+
+}
+
+p.one {
+  word-spacing: 10px;
+  word-spacing: -2px;
+}
+/*-----------------------------------------------------------------------------------------------------------------------------------*/
+
+.normal {
+  line-height: normal;
+  line-height: 1.8; /* ანუ 180% */
+  line-height: 0.9; /* ანუ 90% */
+
+  font-size: 16px;
+  line-height: 1.5;
+}
+/*-----------------------------------------------------------------------------------------------------------------------------------*/
+p {
+  border: 1px solid gray;
+  width: 150px;
+}
+
+.normal { white-space: normal; }
+.nowrap { white-space: nowrap; }
+.pre { white-space: pre; }
+.pre-line { white-space: pre-line; }
+.pre-wrap { white-space: pre-wrap; }
+/*-----------------------------------------------------------------------------------------------------------------------------------*/
+
+h1 {
+  text-shadow: 2px 2px red;
+    text-shadow: 2px 2px 5px red;
+  text-shadow: 0 0 3px #ff0000, 0 0 5px #0000ff;
+}
+
+h1 {
+  color: white;
+  text-shadow: 1px 1px 2px black, 0 0 25px blue, 0 0 5px red;
+}
